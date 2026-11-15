@@ -274,11 +274,9 @@ Pour le comprendre, il faut comprendre comment notre version de YOLO construit s
 
 Dans cette situation, réduire le fichier photo avant de l'envoyer n'aide en rien : le prétraitement l'aurait de toute façon remis à l'échelle du cadre d'entrée de **1280 × 1280 pixels**. Il fallait que la photo occupe moins de place *à l'intérieur de ce cadre*. L'idée est donc de lui faire occuper moins de place dans l'image en ajoutant des marges grises autour. La piste devient donc assez courte dans l'entrée du réseau pour tenir dans une seule boîte.
 
-{à supprimer ?: J'ai gardé cette version plus sélective avec le dézoom. Sur l'ancien détecteur, le même changement de cadrage faisait disparaître certaines pistes.}
+Reste que toutes les photos ne souffrent pas du même problème. Sur une vue lointaine, la piste est déjà petite, et trop dézoomer la fait vraiment disparaître : sur 34 vues lointaines, j'ai perdu 3 pistes.
 
-Reste que toutes les photos ne souffrent pas du même problème. Sur une vue lointaine, la piste est déjà petite ; trop dézoomer pourrait techniquement la faire disparaître.
-
-Pour choisir, je réutilise la taille des bannières déjà repérées. De grandes bannières indiquent une prise de vue proche : l'application dézoome davantage. De petites bannières signalent une vue plus lointaine : elle conserve le cadrage d'origine.
+Pour choisir, je réutilise la taille des bannières déjà repérées. De grandes bannières indiquent une prise de vue proche : l'application dézoome davantage. De petites bannières signalent une vue plus lointaine : elle dézoome moins.
 
 Sur le jeu de test, cette règle a fait passer les pistes tronquées de **11 sur 65 à 1 sur 65**, sans perdre un seul des **66 plateaux**.
 
