@@ -8,7 +8,9 @@ permalink: /blog/preview/6d2f90b8/mappy-hour-montagne
 sitemap: false
 ---
 
-La saison de ski commence. Pour la plupart des gens, ça veut dire farter ses skis. Pour moi, ça veut dire que nos sessions terrasse déménagent de la plaine à la montagne.
+La saison de ski commence, et l'hiver passé, je me suis mis au snowboard. Il était donc temps d'apporter un peu de technologie en altitude.
+
+Je précise pour le snowboard, parce que sinon, un type qui calcule au quart d'heure près l'ensoleillement de tous les bars de Verbier, ça fait tout de suite alcoolique. Alors que là, c'est du sport. Il se trouve juste que nos sessions terrasse déménagent de la plaine à la montagne en même temps que moi.
 
 [Mappy Hour](/mappy-hour) sait déjà dire quelle terrasse est au soleil à l'heure de l'apéro à Lausanne. Il suffisait donc d'ajouter Verbier, La Tzoumaz et Haute-Nendaz à la liste, de lancer le calcul avant d'aller dormir et de se réveiller avec trois stations toutes neuves. Un copier-coller de configuration, en somme.
 
